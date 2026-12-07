@@ -1,5 +1,10 @@
 # CyberSword
 
+La idea es tener en la terminal una herramienta a la que recurrir cuando te llega algo que no te cuadra. Un correo raro, un enlace acortado, un archivo que no sabes de dónde ha salido o un dominio que parece legítimo pero no lo tienes claro.
+
+En lugar de ir mirando cada cosa en una web distinta, CyberSword reúne comprobaciones de reputación, cabeceras, DNS, hashes y otros indicadores, y te permite sacar informes. Los resultados son pistas para investigar, no una garantía de que algo sea seguro.
+
+
 Herramienta de terminal para reunir comprobaciones de ciberseguridad defensiva: correos, enlaces, dominios, archivos e indicadores de amenazas.
 
 Permite consultar reputación, analizar señales sospechosas y generar informes. Las funciones activas deben usarse únicamente con autorización.
