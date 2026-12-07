@@ -13,6 +13,10 @@ Permite consultar reputación, analizar señales sospechosas y generar informes.
 
 ---
 
+## Por dónde empezaría
+
+Si te llega un correo raro, yo empezaría por leer las señales y guardaría el informe para poder volver a ellas. Los resultados separan cosas como cabeceras, reputación y adjuntos. Más abajo explico cómo leer esas pistas y qué depende de tener servicios externos configurados.
+
 ## Funciones principales
 - **Emails** (`.eml` o cabeceras pegadas): SPF, DKIM y DMARC, saltos entre servidores, Reply-To falsos, enlaces, adjuntos y puntuación de phishing.
 - **URLs y dominios**: sigue redirecciones y acortadores hasta el destino real; analiza WHOIS, DNS, certificado TLS, reputación (VirusTotal, Google Safe Browsing, URLhaus, PhishTank) y dominios que imitan marcas (`paypa1.com`, `paypal-secure-login.com`).
